@@ -1,7 +1,7 @@
 # LineageOS 编译指南 (marble / TUNA 镜像)
 
 设备: **Xiaomi Redmi Note 12 Turbo / POCO F5 (marble)**
-分支: **lineage-21.0** (Android 14)
+分支: **lineage-23.2** (Android 16)
 镜像源: **清华大学 TUNA**
 工作目录: `los-tuna/`
 
@@ -17,7 +17,7 @@
 | 磁盘 | 300GB (SSD) | 500GB+ (SSD) |
 | CPU | 4 核 | 8 核+ |
 
-### 安装依赖包 (Ubuntu 20.04/22.04)
+### 安装依赖包 (Ubuntu 24.04/22.04)
 
 ```bash
 sudo apt update
